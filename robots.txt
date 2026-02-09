@@ -1,0 +1,8 @@
+
+User-agent: *
+Allow: /
+Disallow: /checkout
+Disallow: /cart
+Disallow: /admin
+
+Sitemap: https://bardahl-ukraine.com/sitemap.xml
