@@ -77,7 +77,7 @@ export interface Post {
   image: string;
 }
 
-export type ViewState = 'HOME' | 'SHOP' | 'PRODUCT' | 'CART' | 'CHECKOUT' | 'OIL_SELECTOR' | 'PAYMENT_SHIPPING' | 'LEGAL' | 'CONTACTS' | 'BLOG'|'TECHNOLOGIES';
+export type ViewState = 'HOME' | 'SHOP' | 'PRODUCT' | 'CART' | 'CHECKOUT' | 'OIL_SELECTOR' | 'PAYMENT_SHIPPING' | 'LEGAL' | 'CONTACTS' | 'BLOG' | 'BLOG_POST' | 'TECHNOLOGIES';
 
 // Декларации для переменных окружения Vite
 declare global {
